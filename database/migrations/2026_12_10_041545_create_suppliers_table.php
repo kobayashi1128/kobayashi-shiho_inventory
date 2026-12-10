@@ -13,11 +13,11 @@ return new class extends Migration
     {
         Schema::create('suppliers', function (Blueprint $table) {
             $table->id();
-            $table->string('name',100)->comment('仕入先名');
-            $table->string('phone',20)->nullable()->comment('電話番号');
-            $table->string('email',255)->nullable()->comment('メールアドレス');
-            $table->string('address',255)->nullable()->comment('住所');
-             $table->timestamps();
+            $table->string('name', 100)->comment('仕入先名');
+            $table->string('phone', 20)->nullable()->comment('電話番号');
+            $table->string('email', 255)->nullable()->comment('メールアドレス');
+            $table->string('address', 255)->nullable()->comment('住所');
+            $table->timestamps();
         });
     }
 
