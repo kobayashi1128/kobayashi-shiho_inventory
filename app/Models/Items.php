@@ -14,7 +14,6 @@ class Item extends Model
         'code',
         'name',
         'price',
-        'stock',
         'reorder_point',
     ];
 
