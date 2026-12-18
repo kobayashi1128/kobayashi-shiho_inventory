@@ -1,3 +1,7 @@
+# 在庫管理システム
+
+倉庫で保管している商品の在庫・カテゴリ・仕入先を一元管理するWebアプリケーションです。入庫・出庫のたびに担当者・日時・数量・メモを履歴として記録し、在庫不足による出庫ミスを防ぎます。
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
