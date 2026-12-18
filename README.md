@@ -56,3 +56,16 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+# 在庫管理システム
+
+## ログイン情報（初期データ）
+- 担当者1：山田 太郎
+  - メールアドレス：`yamada@example.com`
+  - パスワード：`password123`
+- 担当者2：佐藤 花子
+  - メールアドレス：`sato@example.com`
+  - パスワード：`password123`
+
+## 工夫したところ
+- `StockMovementSeeder` で入出庫履歴から在庫数（入庫合計 − 出庫合計）を集計して更新し、初期データ間の矛盾を防ぎました。
